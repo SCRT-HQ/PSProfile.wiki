@@ -2,14 +2,6 @@
 * [Home](Home)
 * [Initial Setup](Initial-Setup)
 
-# Examples
-
-### User Automation
-* _Content needed_
-
-### Drive Management
-* _Content needed_
-
 # Function Help
 
 ### Command Aliases
