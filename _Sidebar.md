@@ -2,6 +2,12 @@
 * [Home](Home)
 * [Initial Setup](Initial-Setup)
 
+# Topics
+* [Configuration](Configuration)
+* [Helpers](Helpers)
+* [Secrets](Secrets)
+* [Command Aliases](Command-Aliases)
+
 # Function Help
 
 ### Command Aliases

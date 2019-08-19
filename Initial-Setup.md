@@ -69,3 +69,5 @@ This will automatically import your PSProfile whenever you open a new session. T
 if (-not (Test-Path $profile)) { New-Item -ItemType File $profile -Force }
 'Import-Module PSProfile' | Add-Content $profile
 ```
+
+Once PSProfile is imported, you'll have a new variable in your session, `$PSProfile`, that you can inspect if you'd like.
