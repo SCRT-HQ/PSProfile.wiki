@@ -3,7 +3,7 @@ $strings = @('# Getting Started
 * [Home](Home)
 * [Initial Setup](Initial-Setup)
 
-# Topics
+# Concepts
 * [Configuration](Configuration)
 * [Helpers](Helpers)
 * [Secrets](Secrets)
