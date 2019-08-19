@@ -34,9 +34,13 @@ $env:NoNugetRestore = 'True'
 . .\Build.ps1
 $env:NoNugetRestore = $prev
 
+Import-Module .\BuildOutput\PSProfile
+
 Pop-Location
 
-New-MarkdownHelp -Module PSProfile -OutputFolder .\docs -NoMetadata -Force -Verbose
+New-MarkdownHelp -Command (Get-Module PSProfile).ExportedFunctions.Keys -OutputFolder .\docs -NoMetadata -Force -Verbose
+
+#New-MarkdownHelp -Module PSProfile -OutputFolder .\docs -NoMetadata -Force -Verbose
 
 Get-ChildItem (Resolve-Path "..\PSProfile\PSProfile\Public").Path -Directory | Sort-Object Name | ForEach-Object {
     $strings += "### $($_.BaseName)"
