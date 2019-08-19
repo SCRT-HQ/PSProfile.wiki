@@ -4,10 +4,20 @@ $strings = @('# Getting Started
 * [Initial Setup](Initial-Setup)
 
 # Concepts
-* [Configuration](Configuration)
+* [Meta/Configuration](Meta)
+* [Logging](Logging)
 * [Helpers](Helpers)
-* [Secrets](Secrets)
 * [Command Aliases](Command-Aliases)
+* [Modules to Import](Modules-to-Import)
+* [Modules to Install](Modules-to-Install)
+* [Path Aliases](Path-Aliases)
+* [Plugins](Plugins)
+* [Project Paths](Project-Paths)
+* [Prompts](Prompts)
+* [Script Paths](Script-Paths)
+* [Secrets](Secrets)
+* [Symbolic Links](Symbolic-Links)
+* [Variables](Variables)
 
 # Function Help
 ')
