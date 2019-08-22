@@ -5,8 +5,7 @@ An overview of the Plugin Paths concept in PSProfile.
 ## LONG DESCRIPTION
 
 Plugin Paths are stored as an array of strings in the PSProfile
-object property [`$PSProfile.PluginPaths`. The paths in `$env:PSModulePath`]($PSProfile.PluginPaths`. The paths in `$env:PSModulePath)
-
+object property `$PSProfile.PluginPaths`. The paths in `$env:PSModulePath`
 are automatically added for you, so the only paths that need to
 be added here are custom paths unique to your machine.
 
@@ -14,15 +13,12 @@ These paths are searched for plugins to import during PSProfile load.
 
 ## COMMANDS
 
-* [`Add-PSProfilePluginPath`](Add-PSProfilePluginPath)
-
+* `Add-PSProfilePluginPath`
 Adds a new Plugin Path to your PSProfile.
 
-* [`Get-PSProfilePluginPath`](Get-PSProfilePluginPath)
-
+* `Get-PSProfilePluginPath`
 Gets a Plugin Path or the list of Plugin Paths from
 your PSProfile configuration.
 
-* [`Remove-PSProfilePluginPath`](Remove-PSProfilePluginPath)
-
+* `Remove-PSProfilePluginPath`
 Removes a Plugin Path from your PSProfile.
