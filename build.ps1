@@ -1,3 +1,8 @@
+Param (
+    $IncludeConcepts = $true,
+    $GitPush = $true
+)
+
 $wikiRoot = Get-Item $PSScriptRoot
 Write-Host "`nWiki root: $PSScriptRoot"
 Set-Location $PSScriptRoot
@@ -9,6 +14,23 @@ $modulePath = [System.IO.Path]::Combine($PSScriptRoot,'..',$ModuleName)
 git pull -f
 $strings = @()
 $strings += Get-Content (Join-Path $segmentPath 'SidebarHeader.md')
+
+if ($IncludeConcepts) {
+    $conceptPath = Join-Path $PSScriptRoot 'concepts'
+    if (-not (Test-Path $conceptPath)) {
+        New-Item -ItemType Directory $conceptPath -Force
+    }
+    $strings += ""
+    $strings += '# Concepts'
+    $strings += ""
+    Get-ChildItem (Resolve-Path "$modulePath\$ModuleName\Public").Path -Directory | ForEach-Object {
+        $mdPath = Join-Path $conceptPath "$($_.BaseName).md"
+        if (-not (Test-Path $mdPath)) {
+            New-Item -ItemType File $mdPath
+        }
+        $strings += "* [$($_.BaseName)]($($_.BaseName -replace ' ','-'))"
+    }
+}
 
 Get-ChildItem (Join-Path $PSScriptRoot "docs") | Remove-Item -Force
 
@@ -31,10 +53,13 @@ Pop-Location
 
 New-MarkdownHelp -Command (Get-Module $ModuleName).ExportedFunctions.Keys -OutputFolder (Join-Path $PSScriptRoot 'docs') -NoMetadata -Force -Verbose
 
+$strings += ""
 $strings += '# Function Help'
+$strings += ""
 
 Get-ChildItem (Resolve-Path "$modulePath\$ModuleName\Public").Path -Directory | Sort-Object Name | ForEach-Object {
     $strings += "### $($_.BaseName)"
+    $strings += ""
     foreach ($function in (Get-ChildItem $_.FullName | Select-Object -ExpandProperty BaseName | Sort-Object)) {
         $strings += "* [$function]($function)"
     }
@@ -42,11 +67,14 @@ Get-ChildItem (Resolve-Path "$modulePath\$ModuleName\Public").Path -Directory | 
 }
 
 $strings += '# Badges'
+$strings += ""
 
 $strings += Get-Content (Join-Path $segmentPath 'Badges.md')
 
 Set-Content -Path (Join-Path $PSScriptRoot "_Sidebar.md") -Value $strings -Force
 
-git add .
-git commit -m "updated docs and sidebar @ $(Get-Date -Format "o")"
-git push
+if ($GitPush) {
+    git add .
+    git commit -m "updated docs and sidebar @ $(Get-Date -Format "o")"
+    git push
+}
