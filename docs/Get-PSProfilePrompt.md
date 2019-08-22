@@ -8,7 +8,7 @@ If PSScriptAnalyzer is installed, formats the prompt for readability before retu
 ## SYNTAX
 
 ```
-Get-PSProfilePrompt [[-Name] <String>] [-Global] [-Raw] [<CommonParameters>]
+Get-PSProfilePrompt [[-Name] <String>] [-Global] [-NoPSSA] [-Raw] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -44,6 +44,21 @@ Accept wildcard characters: False
 ### -Global
 If $true, adds the global scope to the returned prompt, e.g.
 \`function global:prompt\`
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -NoPSSA
+If $true, does not use PowerShell Script Analyzer's Invoke-Formatter to format the resulting prompt definition.
 
 ```yaml
 Type: SwitchParameter

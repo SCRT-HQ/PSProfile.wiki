@@ -1,58 +1,3 @@
-git pull -f
-$strings = @('# Getting Started
-* [Home](Home)
-* [Initial Setup](Initial-Setup)
-
-# Concepts
-* [Meta/Configuration](Meta)
-* [Logging](Logging)
-* [Helpers](Helpers)
-* [Command Aliases](Command-Aliases)
-* [Modules to Import](Modules-to-Import)
-* [Modules to Install](Modules-to-Install)
-* [Path Aliases](Path-Aliases)
-* [Plugins](Plugins)
-* [Project Paths](Project-Paths)
-* [Prompts](Prompts)
-* [Script Paths](Script-Paths)
-* [Secrets](Secrets)
-* [Symbolic Links](Symbolic-Links)
-* [Variables](Variables)
-
-# Function Help
-')
-
-Get-ChildItem .\docs | Remove-Item -Force
-
-Import-Module platyPS -Force
-Get-Module PSProfile | Remove-Module -Force -ErrorAction SilentlyContinue
-
-Push-Location "$($PSScriptRoot)\..\PSProfile"
-
-$prev = $env:NoNugetRestore
-$env:NoNugetRestore = 'True'
-. .\Build.ps1
-$env:NoNugetRestore = $prev
-
-Import-Module .\BuildOutput\PSProfile
-
-Pop-Location
-
-New-MarkdownHelp -Command (Get-Module PSProfile).ExportedFunctions.Keys -OutputFolder .\docs -NoMetadata -Force -Verbose
-
-#New-MarkdownHelp -Module PSProfile -OutputFolder .\docs -NoMetadata -Force -Verbose
-
-Get-ChildItem (Resolve-Path "..\PSProfile\PSProfile\Public").Path -Directory | Sort-Object Name | ForEach-Object {
-    $strings += "### $($_.BaseName)"
-    foreach ($function in (Get-ChildItem $_.FullName | Select-Object -ExpandProperty BaseName | Sort-Object)) {
-        $strings += "* [$function]($function)"
-    }
-    $strings += ""
-}
-
-$strings += "# Badges`n"
-
-$strings += @'
 <div align="center">
   <!-- Azure Pipelines -->
   <a href="https://dev.azure.com/scrthq/SCRT%20HQ/_build/latest?definitionId=8">
@@ -93,10 +38,3 @@ $strings += @'
   </a>
 </div>
 <br />
-'@
-
-Set-Content -Path (Resolve-Path ".\_Sidebar.md").Path -Value $strings -Force
-
-git add .
-git commit -m "updated docs and sidebar @ $(Get-Date -Format "o")"
-git push

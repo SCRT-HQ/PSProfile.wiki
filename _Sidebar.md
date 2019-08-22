@@ -1,29 +1,19 @@
 # Getting Started
 * [Home](Home)
 * [Initial Setup](Initial-Setup)
-
-# Concepts
-* [Meta/Configuration](Meta)
-* [Logging](Logging)
-* [Helpers](Helpers)
-* [Command Aliases](Command-Aliases)
-* [Modules to Import](Modules-to-Import)
-* [Modules to Install](Modules-to-Install)
-* [Path Aliases](Path-Aliases)
-* [Plugins](Plugins)
-* [Project Paths](Project-Paths)
-* [Prompts](Prompts)
-* [Script Paths](Script-Paths)
-* [Secrets](Secrets)
-* [Symbolic Links](Symbolic-Links)
-* [Variables](Variables)
-
 # Function Help
-
 ### Command Aliases
 * [Add-PSProfileCommandAlias](Add-PSProfileCommandAlias)
 * [Get-PSProfileCommandAlias](Get-PSProfileCommandAlias)
 * [Remove-PSProfileCommandAlias](Remove-PSProfileCommandAlias)
+
+### Configuration
+* [Import-PSProfile](Import-PSProfile)
+* [Import-PSProfileConfiguration](Import-PSProfileConfiguration)
+* [Save-PSProfile](Save-PSProfile)
+* [Update-PSProfileConfig](Update-PSProfileConfig)
+* [Update-PSProfileRefreshFrequency](Update-PSProfileRefreshFrequency)
+* [Update-PSProfileSetting](Update-PSProfileSetting)
 
 ### Helpers
 * [Get-LastCommandDuration](Get-LastCommandDuration)
@@ -37,12 +27,6 @@
 * [Get-PSProfileCommand](Get-PSProfileCommand)
 * [Get-PSProfileImportedCommand](Get-PSProfileImportedCommand)
 * [Get-PSProfileLog](Get-PSProfileLog)
-* [Import-PSProfile](Import-PSProfile)
-* [Import-PSProfileConfiguration](Import-PSProfileConfiguration)
-* [Save-PSProfile](Save-PSProfile)
-* [Update-PSProfileConfig](Update-PSProfileConfig)
-* [Update-PSProfileRefreshFrequency](Update-PSProfileRefreshFrequency)
-* [Update-PSProfileSetting](Update-PSProfileSetting)
 
 ### Modules to Import
 * [Add-PSProfileModuleToImport](Add-PSProfileModuleToImport)
@@ -58,6 +42,11 @@
 * [Add-PSProfilePathAlias](Add-PSProfilePathAlias)
 * [Get-PSProfilePathAlias](Get-PSProfilePathAlias)
 * [Remove-PSProfilePathAlias](Remove-PSProfilePathAlias)
+
+### Plugin Paths
+* [Add-PSProfilePluginPath](Add-PSProfilePluginPath)
+* [Get-PSProfilePluginPath](Get-PSProfilePluginPath)
+* [Remove-PSProfilePluginPath](Remove-PSProfilePluginPath)
 
 ### Plugins
 * [Add-PSProfilePlugin](Add-PSProfilePlugin)
@@ -98,7 +87,6 @@
 * [Remove-PSProfileVariable](Remove-PSProfileVariable)
 
 # Badges
-
 <div align="center">
   <!-- Azure Pipelines -->
   <a href="https://dev.azure.com/scrthq/SCRT%20HQ/_build/latest?definitionId=8">
