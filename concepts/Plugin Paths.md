@@ -11,7 +11,7 @@ be added here are custom paths unique to your machine.
 
 These paths are searched for plugins to import during PSProfile load.
 
-## Commands
+### Commands
 
 * [`Add-PSProfilePluginPath`](Add-PSProfilePluginPath)
 

@@ -13,7 +13,7 @@ perform tasks like adding to the PSProfile log with
 `Write-PSProfileLog` or provide argument completers with
 `Get-PSProfileArguments`.
 
-## Commands
+### Commands
 
 * [`Get-LastCommandDuration`](Get-LastCommandDuration)
 

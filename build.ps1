@@ -27,7 +27,7 @@ if ($IncludeConcepts) {
         $aboutPath = [System.IO.Path]::Combine($modulePath,$ModuleName,"en-US","about_PSProfile_$($_.BaseName -replace ' ','_').help.txt")
         $conceptContent = if (Test-Path $aboutPath) {
             Get-Content $aboutPath | Select-Object -Skip 3 | ForEach-Object {
-                $_ -replace '^SHORT DESCRIPTION',"## Synopsis`n" -replace '^LONG DESCRIPTION',"## Description`n" -replace '^COMMANDS',"## Commands`n" -replace '^\s+\*','*' -replace '^\* `(.*)`',"* [```$1``](`$1)`n" -replace '^\s{4,8}',''
+                $_ -replace '^SHORT DESCRIPTION',"## Synopsis`n" -replace '^LONG DESCRIPTION',"## Description`n" -replace '^COMMANDS',"### Commands`n" -replace '^\s+\*','*' -replace '^\* `(.*)`',"* [```$1``](`$1)`n" -replace '^\s{4,8}',''
             }
         }
         else {

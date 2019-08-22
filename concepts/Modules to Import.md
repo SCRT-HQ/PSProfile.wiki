@@ -14,7 +14,7 @@ and MinimumVersion.
 Modules found in `$PSProfile.ModulesToImport` will be imported to the current
 session during PSProfile load.
 
-## Commands
+### Commands
 
 * [`Add-PSProfileModuleToImport`](Add-PSProfileModuleToImport)
 
