@@ -18,12 +18,15 @@ module so as to not extend the current profile load time.
 
 ## COMMANDS
 
-* `Add-PSProfileModuleToInstall`
+* [`Add-PSProfileModuleToInstall`](Add-PSProfileModuleToInstall)
+
 Adds a new ModuleToInstall to your PSProfile.
 
-* `Get-PSProfileModuleToInstall`
+* [`Get-PSProfileModuleToInstall`](Get-PSProfileModuleToInstall)
+
 Gets a ModuleToInstall or the list of ModulesToInstall from
 your PSProfile configuration.
 
-* `Remove-PSProfileModuleToInstall`
+* [`Remove-PSProfileModuleToInstall`](Remove-PSProfileModuleToInstall)
+
 Removes a ModuleToInstall from your PSProfile.

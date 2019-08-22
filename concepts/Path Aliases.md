@@ -12,12 +12,15 @@ the Helper function `Get-PathAlias` in prompts.
 
 ## COMMANDS
 
-* `Add-PSProfilePathAlias`
+* [`Add-PSProfilePathAlias`](Add-PSProfilePathAlias)
+
 Adds a new Path Alias to your PSProfile.
 
-* `Get-PSProfilePathAlias`
+* [`Get-PSProfilePathAlias`](Get-PSProfilePathAlias)
+
 Gets a Path Alias or the list of Path Aliases from
 your PSProfile configuration.
 
-* `Remove-PSProfilePathAlias`
+* [`Remove-PSProfilePathAlias`](Remove-PSProfilePathAlias)
+
 Removes a Path Alias from your PSProfile.

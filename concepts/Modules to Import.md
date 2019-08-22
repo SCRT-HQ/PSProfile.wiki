@@ -16,12 +16,15 @@ session during PSProfile load.
 
 ## COMMANDS
 
-* `Add-PSProfileModuleToImport`
+* [`Add-PSProfileModuleToImport`](Add-PSProfileModuleToImport)
+
 Adds a new ModuleToImport to your PSProfile.
 
-* `Get-PSProfileModuleToImport`
+* [`Get-PSProfileModuleToImport`](Get-PSProfileModuleToImport)
+
 Gets a ModuleToImport or the list of ModulesToImport from
 your PSProfile configuration.
 
-* `Remove-PSProfileModuleToImport`
+* [`Remove-PSProfileModuleToImport`](Remove-PSProfileModuleToImport)
+
 Removes a ModuleToImport from your PSProfile.

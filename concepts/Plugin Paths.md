@@ -13,12 +13,15 @@ These paths are searched for plugins to import during PSProfile load.
 
 ## COMMANDS
 
-* `Add-PSProfilePluginPath`
+* [`Add-PSProfilePluginPath`](Add-PSProfilePluginPath)
+
 Adds a new Plugin Path to your PSProfile.
 
-* `Get-PSProfilePluginPath`
+* [`Get-PSProfilePluginPath`](Get-PSProfilePluginPath)
+
 Gets a Plugin Path or the list of Plugin Paths from
 your PSProfile configuration.
 
-* `Remove-PSProfilePluginPath`
+* [`Remove-PSProfilePluginPath`](Remove-PSProfilePluginPath)
+
 Removes a Plugin Path from your PSProfile.

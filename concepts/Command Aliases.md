@@ -14,12 +14,15 @@ Command Aliases will be set during PSProfile import.
 
 ## COMMANDS
 
-* `Add-PSProfileCommandAlias`
+* [`Add-PSProfileCommandAlias`](Add-PSProfileCommandAlias)
+
 Adds a new Command Alias to your PSProfile.
 
-* `Get-PSProfileCommandAlias`
+* [`Get-PSProfileCommandAlias`](Get-PSProfileCommandAlias)
+
 Gets a Command Alias or the list of Command Aliases from
 your PSProfile configuration.
 
-* `Remove-PSProfileCommandAlias`
+* [`Remove-PSProfileCommandAlias`](Remove-PSProfileCommandAlias)
+
 Removes a Command Alias from your PSProfile.
