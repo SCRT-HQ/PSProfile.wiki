@@ -26,7 +26,9 @@ if ($IncludeConcepts) {
         $mdPath = Join-Path $conceptPath "$($_.BaseName).md"
         $aboutPath = [System.IO.Path]::Combine($modulePath,$ModuleName,"en-US","about_PSProfile_$($_.BaseName -replace ' ','_').help.txt")
         $conceptContent = if (Test-Path $aboutPath) {
-            (Get-Content $aboutPath) -replace '^([A-Z]+.*$)',"## `$1`n" -replace '^\s+\*','*' -replace '`(.*)`',"[```$1``](`$1)`n" -replace '^\s{4,8}','' | Select-Object -Skip 3
+            Get-Content $aboutPath | Select-Object -Skip 3 | ForEach-Object {
+                $_ -replace '^([A-Z]+.*$)',"## `$1`n" -replace '^\s+\*','*' -replace '`(.*)`',"[```$1``](`$1)`n" -replace '^\s{4,8}',''
+            }
         }
         else {
             ''
