@@ -12,7 +12,7 @@ targeting the corresponding value.
 
 Command Aliases will be set during PSProfile import.
 
-### Commands
+## Commands
 
 * [`Add-PSProfileCommandAlias`](Add-PSProfileCommandAlias)
 

@@ -16,7 +16,7 @@ CurrentUser scope if not already installed. This is done during a PSProfile
 refresh only and handled via background runspace through the PoshRSJob
 module so as to not extend the current profile load time.
 
-### Commands
+## Commands
 
 * [`Add-PSProfileModuleToInstall`](Add-PSProfileModuleToInstall)
 

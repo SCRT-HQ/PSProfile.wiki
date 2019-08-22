@@ -8,7 +8,7 @@ PSProfile contains certain functions aimed at managing the PSProfile
 configuration itself. These are primarily wrapping methods on the PSProfile
 object directly for convenience.
 
-### Commands
+## Commands
 
 * [`Import-PSProfile`](Import-PSProfile)
 

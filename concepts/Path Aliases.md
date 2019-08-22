@@ -10,7 +10,7 @@ property `$PSProfile.PathAliases`.
 Keys stored in this hashtable will be used as short aliases for
 the Helper function `Get-PathAlias` in prompts.
 
-### Commands
+## Commands
 
 * [`Add-PSProfilePathAlias`](Add-PSProfilePathAlias)
 

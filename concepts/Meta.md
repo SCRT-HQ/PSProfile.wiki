@@ -7,7 +7,7 @@ An overview of the Meta functions in PSProfile.
 PSProfile Meta functions exist to provide additional information
 about PSProfile itself.
 
-### Commands
+## Commands
 
 * [`Get-PSProfileCommand`](Get-PSProfileCommand)
 
