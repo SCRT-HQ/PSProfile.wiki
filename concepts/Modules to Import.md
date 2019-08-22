@@ -1,9 +1,9 @@
-## SHORT
- DESCRIPTION
+## SHORT DESCRIPTION
+
 An overview of the Modules to Import concept in PSProfile.
 
-## LONG
- DESCRIPTION
+## LONG DESCRIPTION
+
 Modules to Import are stored as an array of hashtables in the PSProfile
 object property $PSProfile.ModulesToImport.
 

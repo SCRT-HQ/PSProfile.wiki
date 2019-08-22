@@ -1,9 +1,9 @@
-## SHORT
- DESCRIPTION
+## SHORT DESCRIPTION
+
 An overview of the Configuration functions in PSProfile.
 
-## LONG
- DESCRIPTION
+## LONG DESCRIPTION
+
 PSProfile contains certain functions aimed at managing the PSProfile
 configuration itself. These are primarily wrapping methods on the PSProfile
 object directly for convenience.

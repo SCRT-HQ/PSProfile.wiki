@@ -1,9 +1,9 @@
-## SHORT
- DESCRIPTION
+## SHORT DESCRIPTION
+
 An overview of the Command Alias concept in PSProfile.
 
-## LONG
- DESCRIPTION
+## LONG DESCRIPTION
+
 Command Aliases are stored as a hashtable in the PSProfile object
 property $PSProfile.CommandAliases.
 

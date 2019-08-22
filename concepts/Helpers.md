@@ -1,9 +1,9 @@
-## SHORT
- DESCRIPTION
+## SHORT DESCRIPTION
+
 An overview of the Helper functions in PSProfile.
 
-## LONG
- DESCRIPTION
+## LONG DESCRIPTION
+
 PSProfile Helpers are functions that enable easier integration
 with PSProfile.
 

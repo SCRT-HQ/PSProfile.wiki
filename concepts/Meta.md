@@ -1,9 +1,9 @@
-## SHORT
- DESCRIPTION
+## SHORT DESCRIPTION
+
 An overview of the Meta functions in PSProfile.
 
-## LONG
- DESCRIPTION
+## LONG DESCRIPTION
+
 PSProfile Meta functions exist to provide additional information
 about PSProfile itself.
 

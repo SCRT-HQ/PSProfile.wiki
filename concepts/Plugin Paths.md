@@ -1,9 +1,9 @@
-## SHORT
- DESCRIPTION
+## SHORT DESCRIPTION
+
 An overview of the Path Alias concept in PSProfile.
 
-## LONG
- DESCRIPTION
+## LONG DESCRIPTION
+
 Path Aliases are stored as a hashtable in the PSProfile object
 property $PSProfile.PathAliases.
 

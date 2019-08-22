@@ -1,9 +1,9 @@
-## SHORT
- DESCRIPTION
+## SHORT DESCRIPTION
+
 An overview of the Modules to Install concept in PSProfile.
 
-## LONG
- DESCRIPTION
+## LONG DESCRIPTION
+
 Modules to Install are stored as an array of hashtables in the PSProfile
 object property $PSProfile.ModulesToInstall.
 
