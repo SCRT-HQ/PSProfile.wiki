@@ -1,14 +1,14 @@
-## SHORT DESCRIPTION
+## Synopsis
 
 An overview of the Configuration functions in PSProfile.
 
-## LONG DESCRIPTION
+## Description
 
 PSProfile contains certain functions aimed at managing the PSProfile
 configuration itself. These are primarily wrapping methods on the PSProfile
 object directly for convenience.
 
-## COMMANDS
+## Commands
 
 * [`Import-PSProfile`](Import-PSProfile)
 

@@ -1,8 +1,8 @@
-## SHORT DESCRIPTION
+## Synopsis
 
 An overview of the Helper functions in PSProfile.
 
-## LONG DESCRIPTION
+## Description
 
 PSProfile Helpers are functions that enable easier integration
 with PSProfile.
@@ -13,7 +13,7 @@ perform tasks like adding to the PSProfile log with
 `Write-PSProfileLog` or provide argument completers with
 `Get-PSProfileArguments`.
 
-## COMMANDS
+## Commands
 
 * [`Get-LastCommandDuration`](Get-LastCommandDuration)
 

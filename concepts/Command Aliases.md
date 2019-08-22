@@ -1,8 +1,8 @@
-## SHORT DESCRIPTION
+## Synopsis
 
 An overview of the Command Alias concept in PSProfile.
 
-## LONG DESCRIPTION
+## Description
 
 Command Aliases are stored as a hashtable in the PSProfile object
 property `$PSProfile.CommandAliases`.
@@ -12,7 +12,7 @@ targeting the corresponding value.
 
 Command Aliases will be set during PSProfile import.
 
-## COMMANDS
+## Commands
 
 * [`Add-PSProfileCommandAlias`](Add-PSProfileCommandAlias)
 

@@ -1,8 +1,8 @@
-## SHORT DESCRIPTION
+## Synopsis
 
 An overview of the Modules to Install concept in PSProfile.
 
-## LONG DESCRIPTION
+## Description
 
 Modules to Install are stored as an array of hashtables in the PSProfile
 object property `$PSProfile.ModulesToInstall`.
@@ -16,7 +16,7 @@ CurrentUser scope if not already installed. This is done during a PSProfile
 refresh only and handled via background runspace through the PoshRSJob
 module so as to not extend the current profile load time.
 
-## COMMANDS
+## Commands
 
 * [`Add-PSProfileModuleToInstall`](Add-PSProfileModuleToInstall)
 

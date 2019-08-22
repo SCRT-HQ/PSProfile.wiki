@@ -1,13 +1,13 @@
-## SHORT DESCRIPTION
+## Synopsis
 
 An overview of the Meta functions in PSProfile.
 
-## LONG DESCRIPTION
+## Description
 
 PSProfile Meta functions exist to provide additional information
 about PSProfile itself.
 
-## COMMANDS
+## Commands
 
 * [`Get-PSProfileCommand`](Get-PSProfileCommand)
 

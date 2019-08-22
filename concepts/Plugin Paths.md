@@ -1,8 +1,8 @@
-## SHORT DESCRIPTION
+## Synopsis
 
 An overview of the Plugin Paths concept in PSProfile.
 
-## LONG DESCRIPTION
+## Description
 
 Plugin Paths are stored as an array of strings in the PSProfile
 object property `$PSProfile.PluginPaths`. The paths in `$env:PSModulePath`
@@ -11,7 +11,7 @@ be added here are custom paths unique to your machine.
 
 These paths are searched for plugins to import during PSProfile load.
 
-## COMMANDS
+## Commands
 
 * [`Add-PSProfilePluginPath`](Add-PSProfilePluginPath)
 
