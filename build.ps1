@@ -3,7 +3,6 @@ Param (
     $GitPush = $true
 )
 
-$wikiRoot = Get-Item $PSScriptRoot
 Write-Host "`nWiki root: $PSScriptRoot"
 Set-Location $PSScriptRoot
 $ModuleName = (Split-Path $PSScriptRoot -Leaf) -replace '\.wiki$'
@@ -25,9 +24,14 @@ if ($IncludeConcepts) {
     $strings += ""
     Get-ChildItem (Resolve-Path "$modulePath\$ModuleName\Public").Path -Directory | ForEach-Object {
         $mdPath = Join-Path $conceptPath "$($_.BaseName).md"
-        if (-not (Test-Path $mdPath)) {
-            New-Item -ItemType File $mdPath
+        $aboutPath = [System.IO.Path]::Combine($modulePath,$ModuleName,"en-US","about_PSProfile_$($_.BaseName -replace ' ','_').help.txt")
+        $conceptContent = if (Test-Path $aboutPath) {
+            (Get-Content $aboutPath) -replace '^([A-Z]+)','## $1' -replace '^\s+\*','*' -replace '`(.*)`',"[```$1``](`$1)`n" -replace '^\s{4,8}','' | Select-Object -Skip 3
         }
+        else {
+            ''
+        }
+        $conceptContent | Set-Content $mdPath -Force
         $strings += "* [$($_.BaseName)]($($_.BaseName -replace ' ','-'))"
     }
 }
