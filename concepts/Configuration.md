@@ -12,7 +12,8 @@ object directly for convenience.
 
 * [`Import-PSProfile`](Import-PSProfile)
 
-Invokes $PSProfile.Load() to run through the actions typically performed
+Invokes [`$PSProfile.Load()`]($PSProfile.Load())
+ to run through the actions typically performed
 during the initial import of PSProfile. Useful when adding new items to
 PSProfile mid-session.
 
@@ -23,12 +24,14 @@ e.g. one you have migrated from another machine.
 
 * [`Save-PSProfile`](Save-PSProfile)
 
-Invokes $PSProfile.Save() to save your current PSProfile object back
+Invokes [`$PSProfile.Save()`]($PSProfile.Save())
+ to save your current PSProfile object back
 to the Configuration file.
 
 * [`Update-PSProfileConfig`](Update-PSProfileConfig)
 
-Invokes $PSProfile.Refresh() which runs PSProfile tasks that are not
+Invokes [`$PSProfile.Refresh()`]($PSProfile.Refresh())
+ which runs PSProfile tasks that are not
 intended to run often, such as Project Path discovery or module
 installation. This is normally done on a specified
 frequency (default is 1 hour), calling this function will refresh your

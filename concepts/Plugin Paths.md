@@ -1,27 +1,28 @@
 ## SHORT DESCRIPTION
 
-An overview of the Path Alias concept in PSProfile.
+An overview of the Plugin Paths concept in PSProfile.
 
 ## LONG DESCRIPTION
 
-Path Aliases are stored as a hashtable in the PSProfile object
-property $PSProfile.PathAliases.
+Plugin Paths are stored as an array of strings in the PSProfile
+object property [`$PSProfile.PluginPaths`. The paths in `$env:PSModulePath`]($PSProfile.PluginPaths`. The paths in `$env:PSModulePath)
 
-Keys stored in this hashtable will be used as short aliases for
-the Helper function [`Get-PathAlias`](Get-PathAlias)
- in prompts.
+are automatically added for you, so the only paths that need to
+be added here are custom paths unique to your machine.
+
+These paths are searched for plugins to import during PSProfile load.
 
 ## COMMANDS
 
-* [`Add-PSProfilePathAlias`](Add-PSProfilePathAlias)
+* [`Add-PSProfilePluginPath`](Add-PSProfilePluginPath)
 
-Adds a new Path Alias to your PSProfile.
+Adds a new Plugin Path to your PSProfile.
 
-* [`Get-PSProfilePathAlias`](Get-PSProfilePathAlias)
+* [`Get-PSProfilePluginPath`](Get-PSProfilePluginPath)
 
-Gets a Path Alias or the list of Path Aliases from
+Gets a Plugin Path or the list of Plugin Paths from
 your PSProfile configuration.
 
-* [`Remove-PSProfilePathAlias`](Remove-PSProfilePathAlias)
+* [`Remove-PSProfilePluginPath`](Remove-PSProfilePluginPath)
 
-Removes a Path Alias from your PSProfile.
+Removes a Plugin Path from your PSProfile.

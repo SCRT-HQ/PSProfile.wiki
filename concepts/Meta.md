@@ -22,5 +22,6 @@ by PSProfile that are not directly part of PSProfile itself.
 
 * [`Get-PSProfileLog`](Get-PSProfileLog)
 
-Gets the $PSProfile.Log for inspection towards what events
+Gets the [`$PSProfile.Log`]($PSProfile.Log)
+ for inspection towards what events
 may be taking longer than expected during your PSProfile load.

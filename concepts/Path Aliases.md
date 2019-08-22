@@ -5,7 +5,8 @@ An overview of the Path Alias concept in PSProfile.
 ## LONG DESCRIPTION
 
 Path Aliases are stored as a hashtable in the PSProfile object
-property $PSProfile.PathAliases.
+property [`$PSProfile.PathAliases`]($PSProfile.PathAliases)
+.
 
 Keys stored in this hashtable will be used as short aliases for
 the Helper function [`Get-PathAlias`](Get-PathAlias)

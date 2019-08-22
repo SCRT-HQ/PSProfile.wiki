@@ -44,6 +44,7 @@ contextual information about it if so. Useful for prompts.
 
 * [`Write-PSProfileLog`](Write-PSProfileLog)
 
-Writes a PSProfileEvent to the $PSProfile.Log. Useful for
+Writes a PSProfileEvent to the [`$PSProfile.Log`]($PSProfile.Log)
+. Useful for
 custom plugins so that logging remains lightweight and
 centralized.

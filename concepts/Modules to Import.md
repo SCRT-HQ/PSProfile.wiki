@@ -5,13 +5,15 @@ An overview of the Modules to Import concept in PSProfile.
 ## LONG DESCRIPTION
 
 Modules to Import are stored as an array of hashtables in the PSProfile
-object property $PSProfile.ModulesToImport.
+object property [`$PSProfile.ModulesToImport`]($PSProfile.ModulesToImport)
+.
 
 Each hashtable in the array will include at least a module name, but
 also supports other various Import-Module parameters such as RequiredVersion
 and MinimumVersion.
 
-Modules found in $PSProfile.ModulesToImport will be imported to the current
+Modules found in [`$PSProfile.ModulesToImport`]($PSProfile.ModulesToImport)
+ will be imported to the current
 session during PSProfile load.
 
 ## COMMANDS
