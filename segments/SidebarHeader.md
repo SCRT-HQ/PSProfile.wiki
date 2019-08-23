@@ -1,4 +1,3 @@
-# Getting Started
+# PSProfile
 
 * [Home](Home)
-* [Initial Setup](Initial-Setup)

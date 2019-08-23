@@ -7,7 +7,7 @@ Once temporary file is saved, the prompt is updated in $PSProfile.Prompts.
 ## SYNTAX
 
 ```
-Edit-PSProfilePrompt [-Temporary] [<CommonParameters>]
+Edit-PSProfilePrompt [-Save] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -22,12 +22,12 @@ Edit-PSProfilePrompt
 ```
 
 Opens the current prompt as a temporary file in Visual Studio Code to edit.
-Once the file is saved and closed, the prompt is updated with the changes and saved back to $PSProfile.
+Once the file is saved and closed, the active prompt is updated with the changes.
 
 ## PARAMETERS
 
-### -Temporary
-If $true, does not save the PSProfile after updating the prompt.
+### -Save
+If $true, saves prompt back to your PSProfile after updating.
 
 ```yaml
 Type: SwitchParameter

@@ -1,7 +1,6 @@
-# Getting Started
+# PSProfile
 
 * [Home](Home)
-* [Initial Setup](Initial-Setup)
 
 # Concepts
 
@@ -31,6 +30,7 @@
 
 ### Configuration
 
+* [Export-PSProfileConfiguration](Export-PSProfileConfiguration)
 * [Import-PSProfile](Import-PSProfile)
 * [Import-PSProfileConfiguration](Import-PSProfileConfiguration)
 * [Save-PSProfile](Save-PSProfile)
