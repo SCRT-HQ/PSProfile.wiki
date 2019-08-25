@@ -1,3 +1,4 @@
+[CmdletBinding()]
 Param (
     $IncludeConcepts = $true,
     $GitPush = $true

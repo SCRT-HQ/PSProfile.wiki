@@ -40,6 +40,7 @@
 
 ### Helpers
 
+* [Copy-DynamicParameters](Copy-DynamicParameters)
 * [Get-LastCommandDuration](Get-LastCommandDuration)
 * [Get-PathAlias](Get-PathAlias)
 * [Get-PSProfileArguments](Get-PSProfileArguments)

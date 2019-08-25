@@ -15,6 +15,12 @@ perform tasks like adding to the PSProfile log with
 
 ## Commands
 
+* [`Copy-DynamicParameters`](Copy-DynamicParameters)
+
+Copies parameters from a file or function and returns a
+RuntimeDefinedParameterDictionary with the parameters
+replicated. Used in DynamicParam blocks.
+
 * [`Get-LastCommandDuration`](Get-LastCommandDuration)
 
 Gets the duration last command as a timestamp string for
