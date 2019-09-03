@@ -6,7 +6,7 @@ Adds a module to import during PSProfile import.
 ## SYNTAX
 
 ```
-Add-PSProfileModuleToImport [-Name] <String> [-Prefix <String>] [-MinimumVersion <String>]
+Add-PSProfileModuleToImport [-Name] <String[]> [-Prefix <String>] [-MinimumVersion <String>]
  [-RequiredVersion <String>] [-ArgumentList <Object[]>] [-Force] [-Save] [<CommonParameters>]
 ```
 
@@ -28,7 +28,7 @@ Specifies to import posh-git version 0.7.3 during PSProfile import then saves th
 The name of the module to import.
 
 ```yaml
-Type: String
+Type: String[]
 Parameter Sets: (All)
 Aliases:
 

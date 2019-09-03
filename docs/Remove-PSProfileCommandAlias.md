@@ -6,7 +6,7 @@ Removes an alias from $PSProfile.CommandAliases.
 ## SYNTAX
 
 ```
-Remove-PSProfileCommandAlias [-Alias] <String> [-Force] [-Save] [-WhatIf] [-Confirm] [<CommonParameters>]
+Remove-PSProfileCommandAlias [-Alias] <String[]> [-Force] [-Save] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -27,7 +27,7 @@ Removes the alias 'code' from $PSProfile.CommandAliases then saves the updated c
 The alias to remove from $PSProfile.CommandAliases.
 
 ```yaml
-Type: String
+Type: String[]
 Parameter Sets: (All)
 Aliases:
 

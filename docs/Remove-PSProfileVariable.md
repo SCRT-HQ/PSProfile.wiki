@@ -6,7 +6,8 @@ Removes a Variable from $PSProfile.Variables.
 ## SYNTAX
 
 ```
-Remove-PSProfileVariable [-Scope] <String> [-Name] <String> [-Save] [-WhatIf] [-Confirm] [<CommonParameters>]
+Remove-PSProfileVariable [-Scope] <String> [-Name] <String[]> [-Force] [-Save] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -42,13 +43,28 @@ Accept wildcard characters: False
 The name of the Variable to remove from $PSProfile.Variables.
 
 ```yaml
-Type: String
+Type: String[]
 Parameter Sets: (All)
 Aliases:
 
 Required: True
 Position: 2
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Force
+If $true, also removes the variable from the current session at the specified scope.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

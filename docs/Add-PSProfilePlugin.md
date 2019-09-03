@@ -8,7 +8,7 @@ Re-imports your PSProfile once done to load any newly added plugins.
 ## SYNTAX
 
 ```
-Add-PSProfilePlugin [-Name] <String[]> [[-ArgumentList] <Object>] [-Save] [<CommonParameters>]
+Add-PSProfilePlugin [-Name] <String[]> [[-ArgumentList] <Object>] [-NoRefresh] [-Save] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -54,6 +54,21 @@ Aliases:
 Required: False
 Position: 2
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -NoRefresh
+If $true, skips reloading your PSProfile after updating.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

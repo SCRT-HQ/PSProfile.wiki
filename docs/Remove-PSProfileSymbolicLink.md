@@ -6,7 +6,7 @@ Removes a Symbolic Link from $PSProfile.SymbolicLinks.
 ## SYNTAX
 
 ```
-Remove-PSProfileSymbolicLink [-LinkPath] <String> [-Force] [-Save] [-WhatIf] [-Confirm] [<CommonParameters>]
+Remove-PSProfileSymbolicLink [-LinkPath] <String[]> [-Force] [-Save] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -27,7 +27,7 @@ Removes the SymbolicLink 'C:\workstation' from $PSProfile.SymbolicLinks, removes
 The path of the symbolic link to remove from $PSProfile.SymbolicLinks.
 
 ```yaml
-Type: String
+Type: String[]
 Parameter Sets: (All)
 Aliases:
 

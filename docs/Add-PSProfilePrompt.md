@@ -6,7 +6,7 @@ Saves the Content to $PSProfile.Prompts as the Name provided for recall later.
 ## SYNTAX
 
 ```
-Add-PSProfilePrompt [[-Name] <String>] [-Content <Object>] [-SetAsDefault] [<CommonParameters>]
+Add-PSProfilePrompt [[-Name] <String>] [-Content <Object>] [-SetAsDefault] [-Save] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -55,6 +55,21 @@ Accept wildcard characters: False
 
 ### -SetAsDefault
 If $true, sets the prompt as default by updated $PSProfile.Settings.DefaultPrompt.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Save
+If $true, saves the updated PSProfile after updating.
 
 ```yaml
 Type: SwitchParameter

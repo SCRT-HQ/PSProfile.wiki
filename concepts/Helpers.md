@@ -15,11 +15,11 @@ perform tasks like adding to the PSProfile log with
 
 ## Commands
 
-* [`Copy-DynamicParameters`](Copy-DynamicParameters)
+* [`Copy-Parameters`](Copy-Parameters)
 
 Copies parameters from a file or function and returns a
-RuntimeDefinedParameterDictionary with the parameters
-replicated. Used in DynamicParam blocks.
+RuntimeDefinedParameterDictionary with the copied parameters.
+Used in DynamicParam blocks.
 
 * [`Get-LastCommandDuration`](Get-LastCommandDuration)
 

@@ -6,7 +6,7 @@ Exports the PSProfile configuration as a PSD1 file to the desired path.
 ## SYNTAX
 
 ```
-Export-PSProfileConfiguration [-Path] <String> [-Force] [<CommonParameters>]
+Export-PSProfileConfiguration [-Path] <String> [-IncludeVault] [-Force] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -27,6 +27,7 @@ Export-PSProfileConfiguration ~\MyScripts -Force
 ```
 
 Exports the configuration to the resolved path of '~\MyScripts\PSProfile.Configuration.psd1' and overwrites the file if it already exists.
+The exported configuration does *not* include the Vault to prevent secrets from being migrated with the portable configuration that is exported.
 
 ## PARAMETERS
 
@@ -42,6 +43,21 @@ Aliases:
 Required: True
 Position: 1
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -IncludeVault
+If $true, includes the Vault property as well so Secrets are also exported.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -69,6 +85,5 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## OUTPUTS
 
 ## NOTES
-*Any secrets stored in the \`$PSProfile.Vault\` will be exported, but will be unable to be decrypted on another machine or by another user on the same machine due to encryption via Data Protection API.*
 
 ## RELATED LINKS

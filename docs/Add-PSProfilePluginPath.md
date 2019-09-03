@@ -48,7 +48,7 @@ Accept wildcard characters: False
 ```
 
 ### -NoRefresh
-If $true, skips refreshing your PSProfile after updating plugin paths.
+If $true, skips reloading your PSProfile after updating.
 
 ```yaml
 Type: SwitchParameter

@@ -1,23 +1,17 @@
-# Copy-DynamicParameters
+# Copy-Parameters
 
 ## SYNOPSIS
-Copies parameters from a file or function and returns a RuntimeDefinedParameterDictionary with the parameters replicated.
+Copies parameters from a file or function and returns a RuntimeDefinedParameterDictionary with the copied parameters.
 Used in DynamicParam blocks.
 
 ## SYNTAX
 
-### File (Default)
 ```
-Copy-DynamicParameters [-File] <String> [-ExcludeParameter <String[]>] [<CommonParameters>]
-```
-
-### Function
-```
-Copy-DynamicParameters -Function <String> [-ExcludeParameter <String[]>] [<CommonParameters>]
+Copy-Parameters [-From] <String> [-Exclude <String[]>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-Copies parameters from a file or function and returns a RuntimeDefinedParameterDictionary with the parameters replicated.
+Copies parameters from a file or function and returns a RuntimeDefinedParameterDictionary with the copied parameters.
 Used in DynamicParam blocks.
 
 ## EXAMPLES
@@ -30,7 +24,7 @@ function Start-Build {
 \[CmdletBinding()\]
     Param ()
     DynamicParam {
-        Copy-DynamicParameters -File ".\build.ps1"
+        Copy-Parameters -From ".\build.ps1"
     }
     Process {
         #Function logic
@@ -41,13 +35,13 @@ Replicates the parameters from the build.ps1 script into the Start-Build functio
 
 ## PARAMETERS
 
-### -File
-The file to replicate parameters from.
+### -From
+The file or function to copy parameters from.
 
 ```yaml
 Type: String
-Parameter Sets: File
-Aliases:
+Parameter Sets: (All)
+Aliases: File, Function
 
 Required: True
 Position: 1
@@ -56,28 +50,13 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Function
-The function to replicate parameters from.
-
-```yaml
-Type: String
-Parameter Sets: Function
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ExcludeParameter
+### -Exclude
 The parameter or list of parameters to exclude from replicating into the returned Dictionary.
 
 ```yaml
 Type: String[]
 Parameter Sets: (All)
-Aliases:
+Aliases: ExcludeParameter
 
 Required: False
 Position: Named

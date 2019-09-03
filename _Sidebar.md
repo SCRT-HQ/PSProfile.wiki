@@ -34,13 +34,14 @@
 * [Import-PSProfile](Import-PSProfile)
 * [Import-PSProfileConfiguration](Import-PSProfileConfiguration)
 * [Save-PSProfile](Save-PSProfile)
+* [Start-PSProfileConfigurationHelper](Start-PSProfileConfigurationHelper)
 * [Update-PSProfileConfig](Update-PSProfileConfig)
 * [Update-PSProfileRefreshFrequency](Update-PSProfileRefreshFrequency)
 * [Update-PSProfileSetting](Update-PSProfileSetting)
 
 ### Helpers
 
-* [Copy-DynamicParameters](Copy-DynamicParameters)
+* [Copy-Parameters](Copy-Parameters)
 * [Get-LastCommandDuration](Get-LastCommandDuration)
 * [Get-PathAlias](Get-PathAlias)
 * [Get-PSProfileArguments](Get-PSProfileArguments)

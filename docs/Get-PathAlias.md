@@ -49,11 +49,11 @@ Aliases:
 Required: False
 Position: 2
 Default value: $(if ($null -ne $global:PathAliasDirectorySeparator) {
-                $global:PathAliasDirectorySeparator
-            }
-            else {
-                [System.IO.Path]::DirectorySeparatorChar
-            })
+            $global:PathAliasDirectorySeparator
+        }
+        else {
+            [System.IO.Path]::DirectorySeparatorChar
+        })
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

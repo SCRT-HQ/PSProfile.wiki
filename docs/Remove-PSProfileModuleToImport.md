@@ -6,7 +6,7 @@ Removes a module from $PSProfile.ModulesToImport.
 ## SYNTAX
 
 ```
-Remove-PSProfileModuleToImport [-Name] <String> [-Save] [-WhatIf] [-Confirm] [<CommonParameters>]
+Remove-PSProfileModuleToImport [-Name] <String[]> [-Save] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -27,7 +27,7 @@ Removes posh-git from $PSProfile.ModulesToImport then saves the updated configur
 The name of the module to remove from $PSProfile.ModulesToImport.
 
 ```yaml
-Type: String
+Type: String[]
 Parameter Sets: (All)
 Aliases:
 

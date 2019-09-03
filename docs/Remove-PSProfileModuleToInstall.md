@@ -6,7 +6,7 @@ Removes a module from $PSProfile.ModulesToInstall.
 ## SYNTAX
 
 ```
-Remove-PSProfileModuleToInstall [-Name] <String> [-Save] [-WhatIf] [-Confirm] [<CommonParameters>]
+Remove-PSProfileModuleToInstall [-Name] <String[]> [-Save] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -27,7 +27,7 @@ Removes posh-git from $PSProfile.ModulesToInstall then saves the updated configu
 The name of the module to remove from $PSProfile.ModulesToInstall.
 
 ```yaml
-Type: String
+Type: String[]
 Parameter Sets: (All)
 Aliases:
 

@@ -49,7 +49,7 @@ Accept wildcard characters: False
 ```
 
 ### -NoRefresh
-If $true, skips refreshing your PSProfile after updating project paths.
+If $true, skips refreshing your PSProfile after updating.
 
 ```yaml
 Type: SwitchParameter

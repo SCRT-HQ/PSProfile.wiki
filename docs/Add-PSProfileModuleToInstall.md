@@ -7,7 +7,7 @@ Module installations are handled via background job during PSProfile import.
 ## SYNTAX
 
 ```
-Add-PSProfileModuleToInstall [-Name] <String> [-Repository <String>] [-MinimumVersion <String>]
+Add-PSProfileModuleToInstall [-Name] <String[]> [-Repository <String>] [-MinimumVersion <String>]
  [-RequiredVersion <String>] [-AcceptLicense] [-AllowPrerelease] [-Force] [-Save] [<CommonParameters>]
 ```
 
@@ -30,7 +30,7 @@ Specifies to install posh-git version 0.7.3 during PSProfile import if missing t
 The name of the module to install.
 
 ```yaml
-Type: String
+Type: String[]
 Parameter Sets: (All)
 Aliases:
 
