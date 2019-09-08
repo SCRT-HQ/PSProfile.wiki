@@ -6,7 +6,7 @@ Adds a command alias to your PSProfile configuration to set during PSProfile imp
 ## SYNTAX
 
 ```
-Add-PSProfileCommandAlias [-Alias] <String> [-Command] <String> [-Save] [<CommonParameters>]
+Add-PSProfileCommandAlias [-Alias] <String> [-Command] <String> [-Force] [-Save] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -49,6 +49,21 @@ Aliases:
 Required: True
 Position: 2
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Force
+If the alias already exists in $PSProfile.CommandAliases, use -Force to overwrite the existing value.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

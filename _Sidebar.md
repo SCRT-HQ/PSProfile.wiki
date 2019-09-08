@@ -13,6 +13,7 @@
 * [Path Aliases](Path-Aliases)
 * [Plugin Paths](Plugin-Paths)
 * [Plugins](Plugins)
+* [Power Tools](Power-Tools)
 * [Project Paths](Project-Paths)
 * [Prompts](Prompts)
 * [Script Paths](Script-Paths)
@@ -41,6 +42,7 @@
 
 ### Helpers
 
+* [Add-PSProfileToProfile](Add-PSProfileToProfile)
 * [Copy-Parameters](Copy-Parameters)
 * [Get-LastCommandDuration](Get-LastCommandDuration)
 * [Get-PathAlias](Get-PathAlias)
@@ -84,6 +86,22 @@
 * [Add-PSProfilePlugin](Add-PSProfilePlugin)
 * [Get-PSProfilePlugin](Get-PSProfilePlugin)
 * [Remove-PSProfilePlugin](Remove-PSProfilePlugin)
+
+### Power Tools
+
+* [Confirm-ScriptIsValid](Confirm-ScriptIsValid)
+* [Enter-CleanEnvironment](Enter-CleanEnvironment)
+* [Format-Syntax](Format-Syntax)
+* [Get-Definition](Get-Definition)
+* [Get-Gist](Get-Gist)
+* [Get-LongPath](Get-LongPath)
+* [Install-LatestModule](Install-LatestModule)
+* [Open-Code](Open-Code)
+* [Open-Item](Open-Item)
+* [Pop-Path](Pop-Path)
+* [Push-Path](Push-Path)
+* [Start-BuildScript](Start-BuildScript)
+* [Test-RegEx](Test-RegEx)
 
 ### Project Paths
 
