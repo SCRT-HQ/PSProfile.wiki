@@ -7,6 +7,7 @@
 * [Command Aliases](Command-Aliases)
 * [Configuration](Configuration)
 * [Helpers](Helpers)
+* [Init Scripts](Init-Scripts)
 * [Meta](Meta)
 * [Modules to Import](Modules-to-Import)
 * [Modules to Install](Modules-to-Install)
@@ -50,6 +51,15 @@
 * [Get-PSVersion](Get-PSVersion)
 * [Test-IfGit](Test-IfGit)
 * [Write-PSProfileLog](Write-PSProfileLog)
+
+### Init Scripts
+
+* [Add-PSProfileInitScript](Add-PSProfileInitScript)
+* [Disable-PSProfileInitScript](Disable-PSProfileInitScript)
+* [Edit-PSProfileInitScript](Edit-PSProfileInitScript)
+* [Enable-PSProfileInitScript](Enable-PSProfileInitScript)
+* [Get-PSProfileInitScript](Get-PSProfileInitScript)
+* [Remove-PSProfileInitScript](Remove-PSProfileInitScript)
 
 ### Meta
 
