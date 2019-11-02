@@ -8,18 +8,18 @@ Allows tab-completion of GitPath aliases if ProjectPaths are filled out with PSP
 
 ### Path (Default)
 ```
-Open-Code [-Path] <String> [-AddToWorkspace] [-ArgumentList <String[]>] [<CommonParameters>]
+Open-Code [-Path] <String> [-AddToWorkspace] [-WithInsiders] [-ArgumentList <String[]>] [<CommonParameters>]
 ```
 
 ### InputObject
 ```
-Open-Code [[-Path] <String>] [-InputObject <Object>] [-Language <String>] [-Wait] [-ArgumentList <String[]>]
- [<CommonParameters>]
+Open-Code [[-Path] <String>] [-InputObject <Object>] [-Language <String>] [-Wait] [-WithInsiders]
+ [-ArgumentList <String[]>] [<CommonParameters>]
 ```
 
 ### Cookbook
 ```
-Open-Code [-AddToWorkspace] [-ArgumentList <String[]>] [<CommonParameters>]
+Open-Code [-AddToWorkspace] [-WithInsiders] [-ArgumentList <String[]>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -130,6 +130,24 @@ Defaults to $false.
 Type: SwitchParameter
 Parameter Sets: InputObject
 Aliases: w
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -WithInsiders
+If $true, looks for VS Code Insiders to load.
+If $true and code-insiders cannot be found, opens the file using VS Code stable.
+If $false, opens the file using VS Code stable.
+Defaults to $false.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: insiders, wi
 
 Required: False
 Position: Named

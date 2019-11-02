@@ -6,7 +6,7 @@ Edit an InitScript from $PSProfile.InitScripts in Visual Studio Code.
 ## SYNTAX
 
 ```
-Edit-PSProfileInitScript [-Name] <String[]> [-Save] [<CommonParameters>]
+Edit-PSProfileInitScript [-Name] <String[]> [-WithInsiders] [-Save] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -35,6 +35,24 @@ Required: True
 Position: 1
 Default value: None
 Accept pipeline input: True (ByPropertyName, ByValue)
+Accept wildcard characters: False
+```
+
+### -WithInsiders
+If $true, looks for VS Code Insiders to load.
+If $true and code-insiders cannot be found, opens the file using VS Code stable.
+If $false, opens the file using VS Code stable.
+Defaults to $false.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: insiders, wi
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

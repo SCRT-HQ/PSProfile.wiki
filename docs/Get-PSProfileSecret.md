@@ -6,7 +6,7 @@ Gets a Secret from the $PSProfile.Vault.
 ## SYNTAX
 
 ```
-Get-PSProfileSecret [-Name] <String> [-AsPlainText] [-Force] [-WhatIf] [-Confirm] [<CommonParameters>]
+Get-PSProfileSecret [[-Name] <String>] [-AsPlainText] [-Force] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -25,13 +25,14 @@ Gets the Secret named 'MyApiKey' from the $PSProfile.Vault.
 
 ### -Name
 The name of the Secret you would like to retrieve from the Vault.
+If excluded, returns the entire Vault contents.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 1
 Default value: None
 Accept pipeline input: False

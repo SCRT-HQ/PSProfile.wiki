@@ -7,7 +7,7 @@ Once temporary file is saved, the prompt is updated in $PSProfile.Prompts.
 ## SYNTAX
 
 ```
-Edit-PSProfilePrompt [-Save] [<CommonParameters>]
+Edit-PSProfilePrompt [-WithInsiders] [-Save] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -25,6 +25,24 @@ Opens the current prompt as a temporary file in Visual Studio Code to edit.
 Once the file is saved and closed, the active prompt is updated with the changes.
 
 ## PARAMETERS
+
+### -WithInsiders
+If $true, looks for VS Code Insiders to load.
+If $true and code-insiders cannot be found, opens the file using VS Code stable.
+If $false, opens the file using VS Code stable.
+Defaults to $false.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: insiders, wi
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -Save
 If $true, saves prompt back to your PSProfile after updating.
